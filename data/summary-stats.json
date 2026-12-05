@@ -1,0 +1,302 @@
+{
+  "snapshotDate": "2026-12-04",
+  "totalCatalogSize": 14138,
+  "sampleSize": 500,
+  "enrichedWithFullJson": 15,
+  "aiWorkflowCount": 349,
+  "aiWorkflowSharePct": 69.8,
+  "paidTemplateCount": 10,
+  "verifiedCreatorSharePct": 85.4,
+  "medianViews": 17160,
+  "topApps": [
+    {
+      "name": "HTTP Request",
+      "count": 259
+    },
+    {
+      "name": "AI Agent",
+      "count": 209
+    },
+    {
+      "name": "Code",
+      "count": 198
+    },
+    {
+      "name": "OpenAI Chat Model",
+      "count": 196
+    },
+    {
+      "name": "Google Sheets",
+      "count": 120
+    },
+    {
+      "name": "Simple Memory",
+      "count": 99
+    },
+    {
+      "name": "OpenAI",
+      "count": 97
+    },
+    {
+      "name": "Telegram",
+      "count": 79
+    },
+    {
+      "name": "Basic LLM Chain",
+      "count": 74
+    },
+    {
+      "name": "Google Drive",
+      "count": 73
+    },
+    {
+      "name": "Structured Output Parser",
+      "count": 72
+    },
+    {
+      "name": "Gmail",
+      "count": 60
+    },
+    {
+      "name": "Google Gemini Chat Model",
+      "count": 56
+    },
+    {
+      "name": "Default Data Loader",
+      "count": 46
+    },
+    {
+      "name": "Call n8n Workflow Tool",
+      "count": 38
+    }
+  ],
+  "topCategories": [
+    {
+      "name": "Development",
+      "count": 335
+    },
+    {
+      "name": "AI",
+      "count": 335
+    },
+    {
+      "name": "Langchain",
+      "count": 335
+    },
+    {
+      "name": "Core Nodes",
+      "count": 329
+    },
+    {
+      "name": "Data & Storage",
+      "count": 212
+    },
+    {
+      "name": "Communication",
+      "count": 197
+    },
+    {
+      "name": "HITL",
+      "count": 181
+    },
+    {
+      "name": "Productivity",
+      "count": 141
+    },
+    {
+      "name": "Marketing",
+      "count": 54
+    },
+    {
+      "name": "Miscellaneous",
+      "count": 13
+    },
+    {
+      "name": "Utility",
+      "count": 11
+    },
+    {
+      "name": "Sales",
+      "count": 6
+    }
+  ],
+  "topAiPairings": [
+    {
+      "name": "AI Agent + OpenAI Chat Model",
+      "count": 135
+    },
+    {
+      "name": "AI Agent + Simple Memory",
+      "count": 86
+    },
+    {
+      "name": "AI Agent + HTTP Request",
+      "count": 86
+    },
+    {
+      "name": "HTTP Request + OpenAI Chat Model",
+      "count": 79
+    },
+    {
+      "name": "OpenAI Chat Model + Simple Memory",
+      "count": 61
+    },
+    {
+      "name": "Google Sheets + HTTP Request",
+      "count": 59
+    },
+    {
+      "name": "HTTP Request + OpenAI",
+      "count": 43
+    },
+    {
+      "name": "AI Agent + Google Sheets",
+      "count": 42
+    },
+    {
+      "name": "AI Agent + Telegram",
+      "count": 40
+    },
+    {
+      "name": "Basic LLM Chain + HTTP Request",
+      "count": 40
+    }
+  ],
+  "top10Workflows": [
+    {
+      "id": 1954,
+      "name": "AI agent chat",
+      "totalViews": 1856532,
+      "hasAiNodes": true,
+      "apps": [
+        "AI Agent",
+        "OpenAI Chat Model",
+        "Simple Memory",
+        "Chat Trigger"
+      ],
+      "url": "https://n8n.io/workflows/1954"
+    },
+    {
+      "id": 2465,
+      "name": "Building your first WhatsApp chatbot",
+      "totalViews": 545397,
+      "hasAiNodes": true,
+      "apps": [
+        "HTTP Request",
+        "Switch",
+        "WhatsApp Business Cloud",
+        "Manual Trigger",
+        "AI Agent"
+      ],
+      "url": "https://n8n.io/workflows/2465"
+    },
+    {
+      "id": 1750,
+      "name": "Creating an API endpoint",
+      "totalViews": 467480,
+      "hasAiNodes": false,
+      "apps": [
+        "Edit Fields (Set)",
+        "Webhook",
+        "Respond to Webhook"
+      ],
+      "url": "https://n8n.io/workflows/1750"
+    },
+    {
+      "id": 3442,
+      "name": "Fully automated AI video generation & multi-platform publishing",
+      "totalViews": 411607,
+      "hasAiNodes": true,
+      "apps": [
+        "Google Sheets",
+        "HTTP Request",
+        "If",
+        "Merge",
+        "Edit Fields (Set)"
+      ],
+      "url": "https://n8n.io/workflows/3442"
+    },
+    {
+      "id": 2090,
+      "name": "Chat with a database using AI",
+      "totalViews": 358348,
+      "hasAiNodes": true,
+      "apps": [
+        "AI Agent",
+        "OpenAI Chat Model",
+        "Chat Trigger"
+      ],
+      "url": "https://n8n.io/workflows/2090"
+    },
+    {
+      "id": 2753,
+      "name": "RAG chatbot for company documents using Google Drive and Gemini",
+      "totalViews": 354308,
+      "hasAiNodes": true,
+      "apps": [
+        "Google Drive",
+        "Google Drive Trigger",
+        "AI Agent",
+        "Simple Memory",
+        "Recursive Character Text Splitter"
+      ],
+      "url": "https://n8n.io/workflows/2753"
+    },
+    {
+      "id": 5338,
+      "name": "Generate AI viral videos with Seedance and upload to TikTok, YouTube & Instagram",
+      "totalViews": 354048,
+      "hasAiNodes": true,
+      "apps": [
+        "Google Sheets",
+        "HTTP Request",
+        "Merge",
+        "Wait",
+        "Code"
+      ],
+      "url": "https://n8n.io/workflows/5338"
+    },
+    {
+      "id": 2462,
+      "name": "Angie, personal AI assistant with Telegram voice and text",
+      "totalViews": 442073,
+      "hasAiNodes": true,
+      "apps": [
+        "If",
+        "Edit Fields (Set)",
+        "Telegram",
+        "Telegram Trigger",
+        "AI Agent"
+      ],
+      "url": "https://n8n.io/workflows/2462"
+    },
+    {
+      "id": 8642,
+      "name": "Generate AI viral videos with VEO 3 and upload to TikTok",
+      "totalViews": 315848,
+      "hasAiNodes": true,
+      "apps": [
+        "Google Sheets",
+        "HTTP Request",
+        "Edit Fields (Set)",
+        "Wait",
+        "Code"
+      ],
+      "url": "https://n8n.io/workflows/8642"
+    },
+    {
+      "id": 5035,
+      "name": "Generate & auto-post AI videos to social media with Veo3 and Blotato",
+      "totalViews": 292712,
+      "hasAiNodes": true,
+      "apps": [
+        "Google Sheets",
+        "HTTP Request",
+        "Edit Fields (Set)",
+        "Wait",
+        "Schedule Trigger"
+      ],
+      "url": "https://n8n.io/workflows/5035"
+    }
+  ]
+}
