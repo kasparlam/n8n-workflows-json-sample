@@ -91,3 +91,6 @@ Or attach directly to **Claude Desktop / Cursor** via Apify MCP:
 ---
 
 Built by **[Gridline Labs](https://gridlinelabshq.com)** · Also see **[LangSmith Prompt Hub 500-Prompt Eval Sample](https://github.com/kasparlam/langsmith-prompts-eval-sample)** and **[GridSnap for Chrome](https://gridlinelabshq.com/gridsnap)**.
+
+<!-- GRIDLINE_FUNNEL_FOOTER -->
+undefined
